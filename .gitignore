@@ -1,0 +1,49 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.env/
+.venv/
+
+# ===============================
+# Jupyter Notebook
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# Streamlit
+# ===============================
+.streamlit/
+streamlit.log
+
+# ===============================
+# OS / Editor
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===============================
+# Logs & Temporary files
+# ===============================
+*.log
+*.tmp
+*.bak
+
+# ===============================
+# Data (opsional)
+# Uncomment jika tidak ingin upload dataset
+# ===============================
+# data/
+# *.csv
+
+# ===============================
+# Model / Cache
+# ===============================
+.cache/
